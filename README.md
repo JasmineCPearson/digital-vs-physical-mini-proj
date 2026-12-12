@@ -3,7 +3,7 @@
 **INFO 3312 Data Communication · Cornell University · Spring 2026 · Mini-project**
 **Author:** Jasmine Pearson
 
-🔗 **[View the project →](https://pages.github.coecis.cornell.edu/info3312-sp26/proj-mini-jcp348/)**date this path -->
+🔗 **[View the project →](https://pages.github.coecis.cornell.edu/info3312-sp26/proj-mini-jcp348/)**
 
 ## Overview
 
